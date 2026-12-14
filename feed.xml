@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+<title>CarPlay Test</title>
+<link>https://raphaelhohlfeld-dot.github.io/carplay-test/</link>
+<language>de</language>
+<description>Künstlicher Testfeed für den CarPlay-Prototyp. Keine echten Inhalte.</description>
+<itunes:author>Test</itunes:author>
+<itunes:image href="https://raphaelhohlfeld-dot.github.io/carplay-test/cover.jpg"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:block>Yes</itunes:block>
+<item>
+<title>Roter Atlas (Testfolge)</title>
+<description>Künstlicher Testessay, drei Minuten.</description>
+<guid isPermaLink="false">carplay-test-roter-atlas-1</guid>
+<pubDate>Mon, 14 Dec 2026 04:00:00 +0100</pubDate>
+<enclosure url="https://raphaelhohlfeld-dot.github.io/carplay-test/roter-atlas.mp3" length="1440621" type="audio/mpeg"/>
+<itunes:duration>180</itunes:duration>
+</item>
+</channel>
+</rss>

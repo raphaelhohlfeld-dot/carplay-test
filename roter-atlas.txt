@@ -1,0 +1,9 @@
+Null. Testfolge Roter Atlas. Der geheime Testwert ist Bernstein sieben.
+Zwanzig. Testfolge Roter Atlas. Dies ist ein künstlicher Testessay für CarPlay.
+Vierzig. Testfolge Roter Atlas. Der geheime Testwert ist Bernstein sieben.
+Eine Minute. Testfolge Roter Atlas. Dies ist ein künstlicher Testessay für CarPlay.
+Eine Minute zwanzig. Testfolge Roter Atlas. Der geheime Testwert ist Bernstein sieben.
+Eine Minute vierzig. Testfolge Roter Atlas. Dies ist ein künstlicher Testessay für CarPlay.
+Zwei Minuten. Testfolge Roter Atlas. Der geheime Testwert ist Bernstein sieben.
+Zwei Minuten zwanzig. Testfolge Roter Atlas. Dies ist ein künstlicher Testessay für CarPlay.
+Zwei Minuten vierzig. Roter Atlas. Ende der Testfolge.
